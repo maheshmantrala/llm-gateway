@@ -1,0 +1,57 @@
+# Environment variables and secrets
+**/.env
+**/.env.*
+!**/.env.example
+
+# Local credentials and certificates
+**/*.pem
+**/*.key
+**/*.p12
+**/*.pfx
+**/*.jks
+**/*.keystore
+**/*.crt
+**/*.cer
+**/*.der
+**/*.p7b
+**/*.p7c
+**/*.p7s
+
+# Local database files and exported dumps (SQL migrations stay included)
+**/*.db
+**/*.sqlite
+**/*.sqlite3
+**/*.mdb
+**/*.dump
+**/*.backup
+**/*.bak
+**/*.sql.gz
+**/*-dump.sql
+**/*_dump.sql
+**/dumps/
+**/database-backups/
+
+# Machine-specific editor extension state
+**/telemetrySender.path
+
+# Build outputs
+**/target/
+**/dist/
+**/build/
+**/coverage/
+**/node_modules/
+
+# IDE files
+**/.idea/
+**/.vscode/
+
+# Logs and crash reports
+*.log
+hs_err_pid*
+replay_pid*
+
+# JavaScript / TypeScript
+*.tsbuildinfo
+
+# Archives and temporary files
+src.zip
